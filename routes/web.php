@@ -1,7 +1,8 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PublicController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [PublicController::class, 'homepage'] )->name('home');
+Route::get('/insert-review', [PublicController::class, 'insertReview'])->name('insert.review');
+Route::post('/insert-review/submit', [PublicController::class, 'submitReview'])->name('submit.review');

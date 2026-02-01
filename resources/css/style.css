@@ -1,0 +1,142 @@
+:root {
+
+    --first-color: #F7FFF7;
+    --second-color: #292F36;
+    --third-color: #895B1E;
+    --fourth-color: #FF674D;
+    --fifth-color: #008DD5;
+
+    --first-color-transparent: #f7fff720;
+}
+
+.text-color-1 {
+    color: var(--first-color);
+}
+
+.text-color-2 {
+    color: var(--second-color);
+}
+
+.text-color-3 {
+    color: var(--third-color);
+}
+
+.text-color-4 {
+    color: var(--fourth-color);
+}
+
+.text-color-5 {
+    color: var(--fifth-color);
+}
+
+.bg-color-1 {
+    background-color: var(--first-color);
+}
+
+.bg-color-2 {
+    background-color: var(--second-color);
+}
+
+.bg-color-3 {
+    background-color: var(--third-color);
+}
+
+.bg-color-4 {
+    background-color: var(--fourth-color);
+}
+
+.bg-color-5 {
+    background-color: var(--fifth-color);
+}
+
+/* LAYOUT */
+
+.bg-custom-img {
+
+    background-image: url(../../public/media/Background-trip.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+/* NAVBAR */
+
+.custom-logo {
+
+    height: 30px;
+    margin-bottom: 8px;
+    margin-right: 0px;
+
+}
+
+/* WELCOME PAGE */
+
+.custom-title-size {
+
+    height: 500px;
+    width: 100%;
+}
+
+.h1-custom-text-title {
+    font-family: "Clicker Script", cursive;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 140px;
+    color: var(--first-color);
+    text-shadow: 3px 0px var(--second-color), 0px 3px var(--second-color), -3px 0px var(--second-color), 0px -3px var(--second-color);
+}
+
+.h2-custom-text-title {
+    font-family: "Clicker Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: var(--fourth-color);
+    text-shadow: 2px 0px var(--second-color), 0px 2px var(--second-color), -2px 0px var(--second-color), 0px -2px var(--second-color);
+}
+
+/* INSERT REVIEW */
+
+.custom-title-review-size {
+
+    height: 600px;
+    width: 100%;
+}
+
+.box-form-custom {
+
+    background-color: var(--first-color-transparent);
+    backdrop-filter: blur(6px);
+    border-radius: 15px;
+    border: 1px solid var(--first-color-transparent);
+
+}
+
+/* MEDIA QUERIES */
+
+@media (max-width: 768px) {
+
+    /* WELCOME PAGE */
+
+    .custom-title-size {
+
+        height: 380px;
+    }
+
+    .h1-custom-text-title {
+        font-weight: 600;
+        font-style: normal;
+        font-size: 55px;
+        text-shadow: 2px 0px var(--second-color), 0px 2px var(--second-color), -2px 0px var(--second-color), 0px -2px var(--second-color);
+    }
+
+    .h2-custom-text-title {
+        font-weight: 200;
+        font-style: normal;
+        font-size: 25px;
+        text-shadow: 1px 0px var(--second-color), 0px 1px var(--second-color), -1px 0px var(--second-color), 0px -1px var(--second-color);
+    }
+
+
+}
