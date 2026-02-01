@@ -4,10 +4,11 @@
     --second-color: #292F36;
     --third-color: #895B1E;
     --fourth-color: #FF674D;
-    --fifth-color: #008DD5;
+    --fifth-color: #35b900;
 
     --first-color-transparent: #f7fff720;
 }
+
 
 .text-color-1 {
     color: var(--first-color);
@@ -92,7 +93,16 @@
     font-weight: 400;
     font-style: normal;
     font-size: 60px;
-    color: var(--fourth-color);
+    color: var(--fifth-color);
+    text-shadow: 2px 0px var(--second-color), 0px 2px var(--second-color), -2px 0px var(--second-color), 0px -2px var(--second-color);
+}
+
+.h2-custom-text-review {
+    font-family: "Clicker Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
+    color: var(--first-color);
     text-shadow: 2px 0px var(--second-color), 0px 2px var(--second-color), -2px 0px var(--second-color), 0px -2px var(--second-color);
 }
 
@@ -110,6 +120,28 @@
     backdrop-filter: blur(6px);
     border-radius: 15px;
     border: 1px solid var(--first-color-transparent);
+
+}
+
+/* CONTACT MAIL */
+
+
+
+.h1-custom-text-mail {
+    font-family: "Clicker Script", cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 50px;
+    color: var(--second-color);
+    text-shadow: 2px 0px var(--third-color), 0px 2px var(--third-color), -2px 0px var(--third-color), 0px -2px var(--third-color);
+}
+
+.h3-custom-text-mail {
+    font-family: "Clicker Script", cursive;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 25px;
+    color: var(--second-color);
 
 }
 
@@ -138,5 +170,11 @@
         text-shadow: 1px 0px var(--second-color), 0px 1px var(--second-color), -1px 0px var(--second-color), 0px -1px var(--second-color);
     }
 
+    .h2-custom-text-review {
+        font-weight: 200;
+        font-style: normal;
+        font-size: 25px;
+        text-shadow: 1px 0px var(--second-color), 0px 1px var(--second-color), -1px 0px var(--second-color), 0px -1px var(--second-color);
+    }
 
 }
